@@ -61,9 +61,9 @@ same as on the
 
 ---
 
-## September 17, 2026 – Billing through Atlassian
+## October 13, 2026 – Billing through Atlassian
 
-**Version:** 4.0.0 – 4.2.0
+**Version:** 4.2.0
 
 | Area | Features and fixes |
 | --- | --- |
@@ -82,7 +82,7 @@ same as on the
 
 ---
 
-## July 31, 2026 – First public release
+## August 5, 2026 – First public release
 
 **Version:** 3.1.0
 
