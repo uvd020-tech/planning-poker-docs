@@ -10,7 +10,7 @@ show_downloads: false
 
 # Public address: used by jekyll-seo-tag for canonical links and by
 # jekyll-sitemap for sitemap.xml (both are supported on GitHub Pages).
-url: https://docs.vudia.site
+url: https://planning-poker.vudia.site
 plugins:
   - jekyll-seo-tag
   - jekyll-sitemap
