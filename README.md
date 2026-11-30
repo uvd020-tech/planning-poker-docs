@@ -1,4 +1,4 @@
-# Planning Poker for Jira — documentation site
+# Planning Poker for Jira – documentation site
 
 Public documentation for the **Planning Poker for Jira Cloud** app, published
 with GitHub Pages: <https://uvd020-tech.github.io/planning-poker-docs/>

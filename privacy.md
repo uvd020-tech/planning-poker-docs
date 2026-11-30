@@ -1,5 +1,5 @@
 ---
-title: Privacy Policy — Planning Poker for Jira
+title: Privacy Policy – Planning Poker for Jira
 description: "What Planning Poker for Jira reads and stores, where the data lives on Atlassian Forge, and what it never collects."
 ---
 
@@ -28,11 +28,11 @@ To run an estimation game, the app stores the following in Forge storage:
 
 | Data | Why |
 | --- | --- |
-| Game settings — name, card deck, estimation field, privacy flag, options | To run the game as configured |
-| Participants — Atlassian account IDs and display names of the facilitator, estimators and spectators, plus the facilitator's avatar URL | To show who is in the game and who may vote |
-| Work items — Jira key and summary of the items being estimated | To show the backlog of the game |
-| Votes — account ID, display name, the card chosen, the optional note, and the time the vote was cast | To reveal the votes and compute results |
-| Timestamps — when a game was created, last changed and finished | To sort and filter the list of games |
+| Game settings – name, card deck, estimation field, privacy flag, options | To run the game as configured |
+| Participants – Atlassian account IDs and display names of the facilitator, estimators and spectators, plus the facilitator's avatar URL | To show who is in the game and who may vote |
+| Work items – Jira key and summary of the items being estimated | To show the backlog of the game |
+| Votes – account ID, display name, the card chosen, the optional note, and the time the vote was cast | To reveal the votes and compute results |
+| Timestamps – when a game was created, last changed and finished | To sort and filter the list of games |
 | Final estimates | To show results and reports |
 | The last voter list you used | To offer it when you create the next game |
 
@@ -104,7 +104,7 @@ residency follow the Atlassian Cloud infrastructure your site runs on. See the
 Since the app processes data on behalf of your organisation, requests for
 access, correction or deletion of personal data are best raised with your own
 Jira administrator, who controls the site. We will assist administrators with
-any such request — contact [info@vudia.site](mailto:info@vudia.site).
+any such request – contact [info@vudia.site](mailto:info@vudia.site).
 
 ## Changes to this policy
 
@@ -112,7 +112,7 @@ Material changes will be published on this page with an updated date above.
 
 ## Contact
 
-Vudia — [info@vudia.site](mailto:info@vudia.site)
+Vudia – [info@vudia.site](mailto:info@vudia.site)
 
 ---
 

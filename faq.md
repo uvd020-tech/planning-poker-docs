@@ -1,5 +1,5 @@
 ---
-title: FAQ — Planning Poker for Jira
+title: FAQ – Planning Poker for Jira
 description: "Answers to common questions about Planning Poker for Jira: finding the app, inviting the team, why someone cannot vote, the ∞ and ☕ cards, split votes, and where estimates are written in Jira."
 ---
 
@@ -21,7 +21,7 @@ project. See [Documentation home](index.md#where-to-find-the-app).
 
 No. The app has no admin or project settings screen. You only need a Jira
 project with work items, and an estimation field the app is allowed to write
-to — see [Jira configuration](jira-configuration.md).
+to – see [Jira configuration](jira-configuration.md).
 
 ### Do I have to create a game inside a specific project?
 
@@ -56,11 +56,11 @@ as votes and appear in the distribution, but they have no numeric value, so
 choosing one as the final estimate keeps it in the game and the report without
 writing anything to Jira.
 
-### The reveal says "The votes are split" — what now?
+### The reveal says "The votes are split" – what now?
 
 Two or more cards got the same number of votes, so there is no single answer.
-Discuss the difference — the notes people left with their votes usually explain
-it — and click **Re-vote** for a new round.
+Discuss the difference – the notes people left with their votes usually explain
+it – and click **Re-vote** for a new round.
 
 ### Why is there no "Most Votes" number?
 
@@ -75,7 +75,7 @@ any moment without waiting for the timer or for the last voter.
 
 ### Can we estimate without meeting?
 
-Yes — create an **async game** (paid plan). Estimators vote on every work item
+Yes – create an **async game** (paid plan). Estimators vote on every work item
 in their own time before a deadline; votes stay hidden until the review, when
 they are all revealed at once and the facilitator saves the final estimates.
 Estimators get an email invitation and a reminder before the deadline.
@@ -112,8 +112,8 @@ again with the new cards.
 ### Why are T-shirt sizes only available with Original estimate?
 
 Story Points is a numeric Jira field, so the app offers only numeric decks for
-it. With **Original estimate** the sizes are converted before the write —
-XXS 0.5, XS 1, S 2, M 3, L 5, XL 8, XXL 13 — and saved in hours. The room
+it. With **Original estimate** the sizes are converted before the write –
+XXS 0.5, XS 1, S 2, M 3, L 5, XL 8, XXL 13 – and saved in hours. The room
 reports what was actually written.
 
 ### Does deleting a game remove the estimates from Jira?
@@ -127,7 +127,7 @@ already written to work items stay in Jira.
 
 ### Who can see a game?
 
-A public game — anyone who can open the app. A **Private** game — only its
+A public game – anyone who can open the app. A **Private** game – only its
 facilitator, estimators and spectators; for anyone else it does not appear in
 the list and a direct link returns *Game not found or deleted.*
 
@@ -163,7 +163,7 @@ is in the background. Switching back to the tab refreshes it immediately.
 
 ### The game says it is finished and nothing can be changed
 
-A finished game is read-only by design — voting, revealing, the timer and
+A finished game is read-only by design – voting, revealing, the timer and
 editing are all rejected. Its report and CSV export remain available. To
 estimate the same work items again, clone the configuration into a new game
 from the **⋯** menu.

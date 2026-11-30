@@ -1,11 +1,11 @@
 ---
-title: Jira configuration — Planning Poker for Jira
+title: Jira configuration – Planning Poker for Jira
 description: "What Jira needs so Planning Poker can save estimates: the Story Points or original estimate field on the work item screen, and how to fix write errors."
 ---
 
 # Jira configuration
 
-Planning Poker needs no settings of its own — there is no admin screen to fill
+Planning Poker needs no settings of its own – there is no admin screen to fill
 in. What it does need is a Jira field it is allowed to write to. This page
 covers that, and the Jira permissions the participants need.
 
@@ -21,13 +21,13 @@ game:
 
 | Estimation field of the game | Jira target |
 | --- | --- |
-| **Story point estimate** | The Story Points field of the work item — the app looks for a field named *Story Points* or *Story point estimate* on your site |
+| **Story point estimate** | The Story Points field of the work item – the app looks for a field named *Story Points* or *Story point estimate* on your site |
 | **Original estimate** | The original estimate of the work item's time tracking, in hours |
 
 If the direct write fails because the field is not on the work item's edit
 screen, the app makes one more attempt for Story Points: it writes through the
 board the work item belongs to, into the estimation field configured on that
-board. Only if both attempts fail does it report an error — and the message
+board. Only if both attempts fail does it report an error – and the message
 names the cause.
 
 ---
@@ -42,7 +42,7 @@ by the work item type you estimate.
 1. Go to **Project settings → Screens**. (A site admin can do the same from
    **Jira settings → Issues → Screens**.)
 2. Open the screen scheme, and find the screen used by the work item type you
-   estimate — usually the **Edit** screen of *Story*, *Task* or *Bug*.
+   estimate – usually the **Edit** screen of *Story*, *Task* or *Bug*.
 3. Click the screen, and add the **Story Points** field with the
    **Select Field** search box.
 4. If your project uses the new issue layout, open **Issue layout** and make
@@ -99,7 +99,7 @@ So participants need, in the projects being estimated:
 | Permission | Why |
 | --- | --- |
 | **Browse projects** | To see the work items in the backlog and in the game room |
-| **Edit issues** | For the facilitator only — to write the final estimate |
+| **Edit issues** | For the facilitator only – to write the final estimate |
 
 If a participant is missing **Browse projects**, they will join the game but
 see nothing to estimate. If the facilitator is missing **Edit issues**, Jira
@@ -115,7 +115,7 @@ to work items, board read access for the estimate fallback and the *Go to
 Board* link, and Forge storage for the games themselves.
 
 It declares no external permissions. That means the platform itself prevents it
-from making any outbound network call — see the [Privacy Policy](privacy.md).
+from making any outbound network call – see the [Privacy Policy](privacy.md).
 
 ---
 

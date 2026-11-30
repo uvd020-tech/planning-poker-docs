@@ -5,7 +5,7 @@
 # Edit here, then copy the changed files over to that repository.
 theme: jekyll-theme-minimal
 title: Planning Poker for Jira
-description: Team backlog estimation inside Jira Cloud — user guide, privacy policy and support.
+description: Team backlog estimation inside Jira Cloud – user guide, privacy policy and support.
 show_downloads: false
 
 # Public address: used by jekyll-seo-tag for canonical links and by
@@ -32,6 +32,8 @@ nav:
     url: /jira-configuration.html
   - title: FAQ
     url: /faq.html
+  - title: Release notes
+    url: /release-notes.html
   - title: Privacy policy
     url: /privacy.html
   - title: Security policy

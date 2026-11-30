@@ -1,5 +1,5 @@
 ---
-title: Game basics — Planning Poker for Jira
+title: Game basics – Planning Poker for Jira
 description: "Roles, card decks, estimation fields and the terms used in Planning Poker for Jira, to read before configuring your first game."
 ---
 
@@ -40,7 +40,7 @@ Notes:
 
 - Every game has exactly one facilitator. By default it is the person creating
   the game, but you can hand the role to someone else in step 1.
-- At least one estimator is required — the wizard will not let you continue
+- At least one estimator is required – the wizard will not let you continue
   without one.
 - A user who is neither a facilitator, an estimator nor a spectator joins as an
   observer and cannot vote.
@@ -70,7 +70,7 @@ Every preset deck also ends with two special cards:
 
 Special cards behave like any other card in the room: they count towards
 **Voted N/M**, they appear in the distribution, and they can even come out as
-**Most Votes**. What they cannot do is reach Jira — they have no numeric value,
+**Most Votes**. What they cannot do is reach Jira – they have no numeric value,
 so choosing one as the final estimate keeps it in the game and report only, and
 the room says so explicitly.
 
@@ -126,7 +126,7 @@ When the game already has saved estimates:
 
 - a note above the fields shows how many estimates are saved;
 - **Save** asks you to confirm the change;
-- estimates already written to Jira are not moved or converted — they stay in
+- estimates already written to Jira are not moved or converted – they stay in
   the previous field and scale; only new estimates use the new settings;
 - if the deck changes, votes on work items without a saved estimate are
   cleared, so those items are voted on again with the new cards.

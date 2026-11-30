@@ -1,5 +1,5 @@
 ---
-title: Manage games — Planning Poker for Jira
+title: Manage games – Planning Poker for Jira
 description: "The Games screen of Planning Poker for Jira: search and filters, cloning a game, copying its link, reports and CSV export."
 ---
 
@@ -33,7 +33,7 @@ finish**, or when every work item in it has a saved estimate.
 
 | Column | Contents |
 | --- | --- |
-| **Game** | Name — click it to enter the game |
+| **Game** | Name – click it to enter the game |
 | **Created** | When the game was created |
 | **Updated** | Last activity: a reveal, a saved estimate, an edit |
 | **Status** | Active or Finished |
@@ -56,7 +56,7 @@ spectators. The screen lists the 500 most recent games.
 | **Copy game URL** | Anyone who sees the game | Copies a direct link to the game room to the clipboard |
 | **Export results (CSV)** | Anyone who sees the game | Downloads the game's results as a CSV file |
 | **Open report** | Anyone who sees the game | Opens the report, see below |
-| **Edit game** | The facilitator of an active game | Opens the game in the wizard — settings and backlog. See [Game flow](game-flow.md#editing-a-running-game) |
+| **Edit game** | The facilitator of an active game | Opens the game in the wizard – settings and backlog. See [Game flow](game-flow.md#editing-a-running-game) |
 | **Delete game** | The facilitator | Deletes the game, its backlog and every vote in it, after a confirmation. This cannot be undone |
 
 ---
@@ -65,7 +65,7 @@ spectators. The screen lists the 500 most recent games.
 
 **Open report** shows the outcome of one game:
 
-- three counters at the top — how many work items the game holds, how many are
+- three counters at the top – how many work items the game holds, how many are
   estimated, and **SP total**, the sum of the numeric final estimates saved in
   that game;
 - a table of **Work**, **Votes** (how many cards were cast) and **Estimate**
@@ -75,11 +75,11 @@ Work item keys and summaries in the report open Jira in a new tab.
 
 **SP total** counts only values that are numbers. Cards such as **∞**, **☕** or
 T-shirt sizes are shown in the table but do not add to the total; if nothing
-numeric was saved, the counter shows **—**.
+numeric was saved, the counter shows **–**.
 
 ### CSV export
 
-The CSV button in the report — and **Export results (CSV)** in the **⋯** menu —
+The CSV button in the report – and **Export results (CSV)** in the **⋯** menu –
 downloads the same data:
 
 | Column | Contents |

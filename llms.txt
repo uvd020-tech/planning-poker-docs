@@ -15,6 +15,7 @@ Support: info@vudia.site
 - [Manage games](https://planning-poker.vudia.site/manage-games.html): The Games screen of Planning Poker for Jira: search and filters, cloning a game, copying its link, reports and CSV export.
 - [Jira configuration](https://planning-poker.vudia.site/jira-configuration.html): What Jira needs so Planning Poker can save estimates: the Story Points or original estimate field on the work item screen, and how to fix write errors.
 - [FAQ](https://planning-poker.vudia.site/faq.html): Answers to common questions about Planning Poker for Jira: finding the app, inviting the team, why someone cannot vote, the ∞ and ☕ cards, split votes, and where estimates are written in Jira.
+- [Release notes](https://planning-poker.vudia.site/release-notes.html): What changed in each version of Planning Poker for Jira, newest first.
 - [Support](https://planning-poker.vudia.site/support.html): How to get help with Planning Poker for Jira, report a problem or request a feature.
 - [Privacy Policy](https://planning-poker.vudia.site/privacy.html): What Planning Poker for Jira reads and stores, where the data lives on Atlassian Forge, and what it never collects.
 - [Security Policy](https://planning-poker.vudia.site/security.html): How Planning Poker for Jira is built on Atlassian Forge, the permissions it uses, and how to report a security issue.

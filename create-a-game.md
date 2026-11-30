@@ -1,5 +1,5 @@
 ---
-title: Create a game — Planning Poker for Jira
+title: Create a game – Planning Poker for Jira
 description: "How to create a Planning Poker game in Jira: game settings, card deck, estimators, and choosing the work items to estimate by filter or JQL."
 ---
 
@@ -39,7 +39,7 @@ settings and takes you straight to step 2 to pick fresh work items. See
 
 ---
 
-## Step 1 — New game
+## Step 1 – New game
 
 | Setting | Required | What it does |
 | --- | --- | --- |
@@ -47,7 +47,7 @@ settings and takes you straight to step 2 to pick fresh work items. See
 | **Private game** | No | Only the facilitator, the estimators and the spectators can see and open this game. Anyone else who follows the link gets a "not found" response |
 | **Estimation field** | Yes | Where the final estimate is written: **Original estimate** (selected by default) or **Story point estimate**. A duplicated game keeps the field of the original game. See [Game basics](game-basics.md#estimation-fields) |
 | **Card deck** | Yes | The cards the estimators vote with. The available decks depend on the estimation field |
-| **Game mode** | Yes | **Live meeting** — everyone estimates together, one work item at a time. **Async (vote by a deadline)** — estimators vote on every work item in their own time, see [Async games](game-flow.md#async-games). Async is part of the paid plan. The mode can't be changed after the game is created |
+| **Game mode** | Yes | **Live meeting** – everyone estimates together, one work item at a time. **Async (vote by a deadline)** – estimators vote on every work item in their own time, see [Async games](game-flow.md#async-games). Async is part of the paid plan. The mode can't be changed after the game is created |
 | **Voting deadline** | Async only | When voting closes and the review starts. Prefilled with two days from now at 17:00. Must be at least 5 minutes and at most 60 days ahead. Can be changed while votes are still being collected |
 | **Facilitator** | Yes | Runs the game. Defaults to you; type a name to hand it to someone else |
 | **Estimators** | Yes | The people who vote. At least one. If you used a voter list before, a **Last time: …** line appears with a **Use these** button that fills it in again |
@@ -68,7 +68,7 @@ Click the **Add works to game backlog** tab to continue.
 
 ---
 
-## Step 2 — Add works to game backlog
+## Step 2 – Add works to game backlog
 
 This step is a search over your Jira work items. Nothing is searched until you
 narrow it down: with empty filters and an empty search box the app shows
@@ -99,7 +99,7 @@ sprint in openSprints() ORDER BY rank
 ```
 
 which returns the work items of your open sprints. Any JQL your Jira accepts
-works here — the query runs with your own permissions. A syntax error is
+works here – the query runs with your own permissions. A syntax error is
 reported back to you as Jira returned it.
 
 ### The result list
@@ -135,7 +135,7 @@ offers two options:
 | **Only general configuration** | Copies the settings into a new game and opens step 2, where you choose the work items |
 | **Complete game (full duplicate)** | Copies the settings *and* the backlog into a new game |
 
-Votes and saved estimates are never copied — a duplicated game always starts
+Votes and saved estimates are never copied – a duplicated game always starts
 unestimated.
 
 ---

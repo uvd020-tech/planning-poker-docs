@@ -1,5 +1,5 @@
 ---
-title: Support — Planning Poker for Jira
+title: Support – Planning Poker for Jira
 description: "How to get help with Planning Poker for Jira, report a problem or request a feature."
 ---
 
@@ -14,7 +14,7 @@ Most questions are answered in the documentation:
 | Question | Page |
 | --- | --- |
 | The estimate is not saved to Jira | [Jira configuration](jira-configuration.md) |
-| Someone cannot vote | [FAQ — Why can't I vote?](faq.md#why-cant-i-vote) |
+| Someone cannot vote | [FAQ – Why can't I vote?](faq.md#why-cant-i-vote) |
 | How the game is played | [Game flow](game-flow.md) |
 | Decks, roles, estimation fields | [Game basics](game-basics.md) |
 | Anything else | [FAQ](faq.md) |
@@ -38,7 +38,7 @@ To help us reproduce the problem, please include:
 ## Feature requests
 
 Send them to the same address. Tell us what you are trying to achieve rather
-than the solution you have in mind — it usually leads to a better fit.
+than the solution you have in mind – it usually leads to a better fit.
 
 ## Privacy
 
