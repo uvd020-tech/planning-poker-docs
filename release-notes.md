@@ -13,6 +13,18 @@ same as on the
 
 ---
 
+## December 1, 2026 – Personal data reporting
+
+**Version:** 6.0.0
+
+| Area | Features and fixes |
+| --- | --- |
+| Privacy | Once a week the app reports to Atlassian which user accounts it keeps data about. When an account is closed, the app removes that person from games; their votes stay in the results as “Former user”. When someone changes their profile, their name in games is updated. |
+| Privacy | Error messages returned by Jira are no longer written to the app logs. |
+| Permissions | This version asks for one new permission: reporting personal data. |
+
+---
+
 ## November 26, 2026 – Security and maintenance
 
 **Version:** 5.2.0 – 5.3.0
