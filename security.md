@@ -7,11 +7,11 @@ description: "How Planning Poker for Jira is built on Atlassian Forge, the permi
 
 **App:** Planning Poker for Jira Cloud
 
-**Last updated:** 14 August 2026
+**Last updated:** 1 December 2026
 
 [← Documentation home](index.md)
 
-This policy describes how Planning Poker Free - Best Planner ("the app"), developed and maintained by Vudia, protects your data and manages security risk. It complements our [Privacy Policy](privacy.md).
+This policy describes how Planning Poker for Jira ("the app"), developed and maintained by Vudia, protects your data and manages security risk. It complements our [Privacy Policy](privacy.md).
 
 ## 1. Architecture and Hosting
 
@@ -46,13 +46,13 @@ The app's declared scopes are limited to what the product needs: read access to 
 - **MFA:** Multi-factor authentication is enforced on our GitHub organization, Atlassian Developer Console, and email accounts.
 - **Credential storage:** Team members use a password manager for all work-related credentials; no shared or reused passwords for these systems.
 - **Dependency management:** Dependabot is enabled on our GitHub repositories and automatically opens pull requests when a dependency has a known vulnerability.
-- **Code changes:** Changes are made on feature branches and reviewed before being merged and deployed via the Forge CLI.
+- **Code changes:** Changes are tracked in a private Git repository and deployed via the Forge CLI.
 
 ## 5. Vulnerability Management
 
 We follow OWASP Top 10 guidance during development and rely on Dependabot to flag vulnerable dependencies as they're disclosed.
 
-We are evaluating enrollment in the Atlassian Marketplace–managed security bug bounty program (via Bugcrowd), which Atlassian provides to partners at no cost, ahead of Atlassian's requirement that such programs be public by June 30, 2026.
+We do not currently participate in the Atlassian Marketplace security bug bounty program. Please report vulnerabilities to security@vudia.site.
 
 Vulnerabilities reported to us – whether by Atlassian, a researcher, or a customer – are triaged and fixed within Atlassian's Marketplace SLA timeframes for cloud apps (currently 10 days for Critical severity, 28 days for High severity).
 

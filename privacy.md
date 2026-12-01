@@ -7,7 +7,7 @@ description: "What Planning Poker for Jira reads and stores, where the data live
 
 **App:** Planning Poker for Jira Cloud
 
-**Last updated:** 5 August 2026
+**Last updated:** 1 December 2026
 
 [← Documentation home](index.md)
 
@@ -54,13 +54,25 @@ This includes:
 - the list of Jira field definitions, to locate the Story Points field on your
   site;
 - the boards of a project, to build the **Go to Board** link and to save an
-  estimate when the field is missing from the work item's screen.
+  estimate when the field is missing from the work item's screen;
+- your time zone, when the app sends an email about an async game, to show the
+  deadline in your local time (it is not stored).
 
 ## What the app writes to Jira
 
 Only the final estimate agreed by your team, and only when the facilitator
 clicks **Save estimate**. It is written to the field selected when the game was
 created: the story point estimate field, or the original time estimate.
+
+## Email notifications (async games)
+
+In async games the app asks Jira to send emails: an invitation to estimators
+when they are added to a game, one reminder before the deadline to those who
+have not voted on every work item, and a notice to the facilitator when the
+deadline closes voting. Jira sends these emails; the app does not store email
+addresses. The emails contain the game name, the deadline, vote counts, a link
+to the game and, where relevant, names (who invited you; who has not voted at
+all). Jira adds the card of a work item from the game.
 
 ## Estimate suggestions
 
