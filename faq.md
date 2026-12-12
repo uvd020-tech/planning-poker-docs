@@ -1,6 +1,6 @@
 ---
-title: FAQ – Planning Poker for Jira
-description: "Answers to common questions about Planning Poker for Jira: finding the app, inviting the team, why someone cannot vote, the ∞ and ☕ cards, split votes, and where estimates are written in Jira."
+title: FAQ – Planning poker+ for Jira
+description: "Answers to common questions about Planning poker+ for Jira: finding the app, inviting the team, why someone cannot vote, the ∞ and ☕ cards, split votes, and where estimates are written in Jira."
 ---
 
 # Frequently asked questions
@@ -14,7 +14,7 @@ description: "Answers to common questions about Planning Poker for Jira: finding
 ### Where do I find the app after installing it?
 
 In two places, both opening the same **Games** screen: **Apps → Planning
-Poker** in the Jira top navigation, and the **Planning Poker** tab inside a
+poker+** in the Jira top navigation, and the **Planning poker+** tab inside a
 project. See [Documentation home](index.md#where-to-find-the-app).
 
 ### Is there anything to configure before the first game?

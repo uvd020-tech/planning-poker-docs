@@ -1,6 +1,6 @@
 ---
-title: Release notes – Planning Poker for Jira
-description: "What changed in each version of Planning Poker for Jira, newest first: new features, fixes, security and maintenance updates."
+title: Release notes – Planning poker+ for Jira
+description: "What changed in each version of Planning poker+ for Jira, newest first: new features, fixes, security and maintenance updates."
 ---
 
 # Release notes
@@ -10,6 +10,17 @@ description: "What changed in each version of Planning Poker for Jira, newest fi
 What changed in each version of the app, newest first. Version numbers are the
 same as on the
 [Atlassian Marketplace](https://marketplace.atlassian.com/apps/36487747).
+
+---
+
+## December 12, 2026 – New name: Planning poker+
+
+**Version:** 6.2.0 – 6.4.0
+
+| Area | Features and fixes |
+| --- | --- |
+| Name | The app is now called Planning poker+ in Jira and Planning poker+ for Jira on the Marketplace. The Apps menu, the project tab, emails and new game names use the new name. |
+| Games screen | The **Games** title is no longer shown twice. |
 
 ---
 

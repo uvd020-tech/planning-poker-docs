@@ -1,17 +1,17 @@
 ---
-title: Security Policy – Planning Poker for Jira
-description: "How Planning Poker for Jira is built on Atlassian Forge, the permissions it uses, and how to report a security issue."
+title: Security Policy – Planning poker+ for Jira
+description: "How Planning poker+ for Jira is built on Atlassian Forge, the permissions it uses, and how to report a security issue."
 ---
 
 # Security Policy
 
-**App:** Planning Poker for Jira Cloud
+**App:** Planning poker+ for Jira Cloud
 
 **Last updated:** 1 December 2026
 
 [← Documentation home](index.md)
 
-This policy describes how Planning Poker for Jira ("the app"), developed and maintained by Vudia, protects your data and manages security risk. It complements our [Privacy Policy](privacy.md).
+This policy describes how Planning poker+ for Jira ("the app"), developed and maintained by Vudia, protects your data and manages security risk. It complements our [Privacy Policy](privacy.md).
 
 ## 1. Architecture and Hosting
 

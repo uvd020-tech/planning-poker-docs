@@ -1,5 +1,5 @@
 ---
-title: Game flow – Planning Poker for Jira
+title: Game flow – Planning poker+ for Jira
 description: "How a Planning Poker round runs in Jira: secret voting, notes, the round timer, Suggest estimate, revealing votes, re-voting and saving the final estimate."
 ---
 
@@ -16,8 +16,8 @@ facilitator saves a final estimate for it.
 
 There are two ways in:
 
-- **From the Games screen.** Open **Apps → Planning Poker** or the
-  **Planning Poker** tab in a project, find the game and click its name.
+- **From the Games screen.** Open **Apps → Planning poker+** or the
+  **Planning poker+** tab in a project, find the game and click its name.
 - **From a link.** The facilitator copies it with **⋯ → Copy game URL** and
   shares it. The link opens the game room directly.
 

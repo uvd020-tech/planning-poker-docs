@@ -1,11 +1,11 @@
 ---
-title: Privacy Policy – Planning Poker for Jira
-description: "What Planning Poker for Jira reads and stores, where the data lives on Atlassian Forge, and what it never collects."
+title: Privacy Policy – Planning poker+ for Jira
+description: "What Planning poker+ for Jira reads and stores, where the data lives on Atlassian Forge, and what it never collects."
 ---
 
 # Privacy Policy
 
-**App:** Planning Poker for Jira Cloud
+**App:** Planning poker+ for Jira Cloud
 
 **Last updated:** 1 December 2026
 
@@ -13,7 +13,7 @@ description: "What Planning Poker for Jira reads and stores, where the data live
 
 ## Summary
 
-Planning Poker is an [Atlassian Forge](https://developer.atlassian.com/platform/forge/)
+Planning poker+ is an [Atlassian Forge](https://developer.atlassian.com/platform/forge/)
 app. It runs entirely on Atlassian's infrastructure. It has no servers of its
 own, makes no outbound network calls, and sends no data to any third party.
 Everything the app stores stays inside the Forge platform, within your

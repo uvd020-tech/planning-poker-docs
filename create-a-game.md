@@ -1,5 +1,5 @@
 ---
-title: Create a game – Planning Poker for Jira
+title: Create a game – Planning poker+ for Jira
 description: "How to create a Planning Poker game in Jira: game settings, card deck, estimators, and choosing the work items to estimate by filter or JQL."
 ---
 
@@ -29,7 +29,7 @@ session so everyone can see what is being estimated.
 
 ## Start the wizard
 
-Open **Apps → Planning Poker** (or the **Planning Poker** tab inside a project)
+Open **Apps → Planning poker+** (or the **Planning poker+** tab inside a project)
 and click **+ New game**.
 
 You can also start from an existing game: the **⋯** menu on the Games screen

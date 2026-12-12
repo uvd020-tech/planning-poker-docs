@@ -1,11 +1,11 @@
 ---
-title: Jira configuration – Planning Poker for Jira
-description: "What Jira needs so Planning Poker can save estimates: the Story Points or original estimate field on the work item screen, and how to fix write errors."
+title: Jira configuration – Planning poker+ for Jira
+description: "What Jira needs so Planning poker+ can save estimates: the Story Points or original estimate field on the work item screen, and how to fix write errors."
 ---
 
 # Jira configuration
 
-Planning Poker needs no settings of its own – there is no admin screen to fill
+Planning poker+ needs no settings of its own – there is no admin screen to fill
 in. What it does need is a Jira field it is allowed to write to. This page
 covers that, and the Jira permissions the participants need.
 

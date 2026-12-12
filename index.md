@@ -1,11 +1,11 @@
 ---
-title: Planning Poker for Jira – Documentation
-description: "Planning Poker for Jira Cloud: the team votes on work items in secret, all cards are revealed at once, and the agreed estimate is saved to the Story Points field or the original time estimate."
+title: Planning poker+ for Jira – Documentation
+description: "Planning poker+ for Jira Cloud: the team votes on work items in secret, all cards are revealed at once, and the agreed estimate is saved to the Story Points field or the original time estimate."
 ---
 
-# Planning Poker for Jira
+# Planning poker+ for Jira
 
-Planning Poker for Jira Cloud is an estimation app for agile teams. The team
+Planning poker+ for Jira Cloud is an estimation app for agile teams. The team
 votes on a work item in secret, all cards are revealed at once, and the agreed
 number is written into the Jira field you chose when the game was created.
 
@@ -34,13 +34,13 @@ makes no outbound network calls – see the [Privacy Policy](privacy.md).
 
 ## Where to find the app
 
-Once installed, Planning Poker appears in two places in Jira. Both open the
+Once installed, Planning poker+ appears in two places in Jira. Both open the
 same **Games** screen:
 
 | Entry point | Path |
 | --- | --- |
-| Jira top navigation | **Apps → Planning Poker** |
-| Project (space) sidebar | The **Planning Poker** tab inside a project |
+| Jira top navigation | **Apps → Planning poker+** |
+| Project (space) sidebar | The **Planning poker+** tab inside a project |
 
 The difference is only a convenience: when you open the app from inside a
 project, that project is preselected in the **Spaces** filter on the backlog
@@ -54,7 +54,7 @@ configuration is required before the first game.
 
 ## Quick start
 
-1. Open **Apps → Planning Poker** and click **+ New game**.
+1. Open **Apps → Planning poker+** and click **+ New game**.
 2. **Step 1 – New game.** Enter a name, pick the **Estimation field** and the
    **Card deck**, choose the **Facilitator**, and add at least one
    **Estimator**. See [Create a game](create-a-game.md).

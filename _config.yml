@@ -4,7 +4,7 @@
 # (these files copied into its root, Pages: main -> /).
 # Edit here, then copy the changed files over to that repository.
 theme: jekyll-theme-minimal
-title: Planning Poker for Jira
+title: Planning poker+ for Jira
 description: Team backlog estimation inside Jira Cloud – user guide, privacy policy and support.
 show_downloads: false
 
