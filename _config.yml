@@ -11,6 +11,11 @@ show_downloads: false
 # Public address: used by jekyll-seo-tag for canonical links and by
 # jekyll-sitemap for sitemap.xml (both are supported on GitHub Pages).
 url: https://planning-poker.vudia.site
+
+# Default social image (jekyll-seo-tag adds og:image / twitter:image and summary_large_image).
+image:
+  path: /assets/img/social.png
+  alt: "Planning poker+ for Jira: a team voting with secret cards on a work item, with the Suggest estimate button and voting status"
 plugins:
   - jekyll-seo-tag
   - jekyll-sitemap
