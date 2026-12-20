@@ -11,6 +11,8 @@ you can move back and forth before you create the game.
 
 [← Documentation home](index.md) · [Game basics](game-basics.md)
 
+> **Step-by-step guide:** [Story points or hours? Choosing a deck and an estimation field for planning poker in Jira](https://vudia.site/blog/planning-poker-decks-and-fields/) on the Vudia blog.
+
 ---
 
 ## Requirements

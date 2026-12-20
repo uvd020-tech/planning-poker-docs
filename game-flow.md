@@ -204,6 +204,8 @@ discusses the split ones, can run a **Re-vote**, and saves the final estimates
 as described above. On the Games screen the game is marked **Async · until
 …** while votes are collected and **Async · in review** afterwards.
 
+> **Step-by-step guide:** [Estimate a backlog without a meeting: async planning poker in Jira](https://vudia.site/blog/async-planning-poker/) and [Live or async planning poker: which one fits your team?](https://vudia.site/blog/live-or-async-planning-poker/) on the Vudia blog.
+
 ---
 
 ## Editing a running game
