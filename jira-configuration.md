@@ -11,6 +11,8 @@ covers that, and the Jira permissions the participants need.
 
 [← Documentation home](index.md) · [Manage games](manage-games.md)
 
+> **Step-by-step guide:** [Planning poker estimate won't save to Jira? Fixing the Story Points field](https://vudia.site/blog/save-story-points-to-jira/) on the Vudia blog.
+
 ---
 
 ## How the app writes the estimate
