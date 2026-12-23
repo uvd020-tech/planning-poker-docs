@@ -12,6 +12,10 @@ show_downloads: false
 # jekyll-sitemap for sitemap.xml (both are supported on GitHub Pages).
 url: https://planning-poker.vudia.site
 
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
 # Default social image for every page: jekyll-seo-tag reads `image` from page
 # front matter, so it is set through `defaults` (adds og:image, twitter:image
 # and summary_large_image).
